@@ -1,0 +1,15 @@
+>test_standard
+ATCGATCGATCGATCGATCGATCG
+>test_with_N
+ANNCGATNNATCGATCGNNATCG
+>test_with_degenerate
+AYRGATWSATYRCGATKMBVDH
+>test_mixed
+AAAAATTTTTGGGGGCCCCC
+AYRWSKMBDHVNATCG
+NNNNNNNNNNNNNNNN
+ATCGATCGATCG
+>test_lowercase
+atcgatcgyrwskmbdhvn
+>weird_chars
+ATCG!@#$%^&*()ATCG
